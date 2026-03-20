@@ -1,0 +1,9 @@
+opencv-python
+torch
+transformers
+Pillow
+chromadb
+groq
+gradio
+matplotlib
+numpy
